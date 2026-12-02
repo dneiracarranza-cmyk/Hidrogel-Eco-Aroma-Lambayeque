@@ -1,0 +1,332 @@
+/* VARIABLES Y RESET BÁSICO */
+:root {
+    --verde-oscuro: #1b4332;
+    --verde-principal: #2d6a4f;
+    --verde-claro: #d8f3dc;
+    --acento-citrico: #f4a261;
+    --fondo-pagina: #f4f7f5;
+    --blanco: #ffffff;
+    --texto-oscuro: #1f2933;
+    --texto-suave: #52606d;
+    --borde: #dce5df;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: var(--fondo-pagina);
+    color: var(--texto-oscuro);
+    line-height: 1.6;
+}
+
+.contenedor {
+    max-width: 1050px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* ENCABEZADO (LOGO E INTEGRANTES) */
+.encabezado-principal {
+    background-color: var(--blanco);
+    border-bottom: 4px solid var(--verde-principal);
+    padding: 18px 20px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.contenedor-header {
+    max-width: 1050px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.info-colegio {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.espacio-logo {
+    width: 75px;
+    height: 75px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 2px dashed var(--verde-principal);
+    background-color: var(--verde-claro);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.espacio-logo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.placeholder-logo {
+    display: none;
+    font-size: 0.7rem;
+    font-weight: bold;
+    color: var(--verde-oscuro);
+    text-align: center;
+    padding: 5px;
+}
+
+.texto-colegio h1 {
+    font-size: 1.4rem;
+    color: var(--verde-oscuro);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.texto-colegio p {
+    font-size: 0.9rem;
+    color: var(--texto-suave);
+}
+
+.info-integrantes {
+    background-color: var(--verde-claro);
+    padding: 12px 18px;
+    border-radius: 10px;
+    border-left: 4px solid var(--verde-principal);
+}
+
+.badge-grado {
+    display: inline-block;
+    background-color: var(--verde-oscuro);
+    color: var(--blanco);
+    font-size: 0.8rem;
+    font-weight: bold;
+    padding: 2px 10px;
+    border-radius: 20px;
+    margin-bottom: 5px;
+}
+
+.info-integrantes h3 {
+    font-size: 0.95rem;
+    color: var(--verde-oscuro);
+}
+
+.info-integrantes ul {
+    list-style: none;
+    font-size: 0.92rem;
+    font-weight: 600;
+    color: var(--texto-oscuro);
+}
+
+/* PORTADA HERO */
+.hero {
+    background: linear-gradient(135deg, var(--verde-oscuro), var(--verde-principal));
+    color: var(--blanco);
+    text-align: center;
+    padding: 45px 20px;
+    margin-bottom: 30px;
+}
+
+.etiqueta-unidad {
+    display: inline-block;
+    background-color: rgba(255, 255, 255, 0.18);
+    padding: 5px 14px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    margin-bottom: 12px;
+}
+
+.hero h2 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 1.05rem;
+    max-width: 700px;
+    margin: 0 auto;
+    opacity: 0.95;
+}
+
+/* TARJETAS DE SECCIÓN */
+.tarjeta {
+    background-color: var(--blanco);
+    border-radius: 12px;
+    padding: 28px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+    border: 1px solid var(--borde);
+}
+
+.tarjeta h2 {
+    color: var(--verde-oscuro);
+    font-size: 1.45rem;
+    margin-bottom: 15px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--verde-claro);
+}
+
+.intro-seccion {
+    color: var(--texto-suave);
+    margin-bottom: 20px;
+}
+
+/* GRID DE INGREDIENTES CON FOTOS */
+.grid-ingredientes {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 18px;
+}
+
+.item-ingrediente {
+    background-color: #fafcfb;
+    border: 1px solid var(--borde);
+    border-top: 4px solid var(--acento-citrico);
+    border-radius: 10px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.foto-ingrediente {
+    width: 100%;
+    height: 170px;
+    background-color: #e9f2ec;
+    position: relative;
+}
+
+.foto-ingrediente img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.placeholder-foto {
+    display: none;
+    width: 100%;
+    height: 100%;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-bottom: 2px dashed var(--verde-principal);
+    color: var(--verde-oscuro);
+    font-weight: bold;
+    text-align: center;
+    padding: 15px;
+}
+
+.placeholder-foto small {
+    font-weight: normal;
+    color: var(--texto-suave);
+    margin-top: 4px;
+}
+
+.contenido-ingrediente {
+    padding: 16px;
+}
+
+.item-ingrediente .cantidad {
+    display: inline-block;
+    background-color: var(--verde-principal);
+    color: var(--blanco);
+    font-weight: bold;
+    font-size: 0.85rem;
+    padding: 3px 10px;
+    border-radius: 6px;
+    margin-bottom: 8px;
+}
+
+.item-ingrediente h3 {
+    font-size: 1.1rem;
+    color: var(--verde-oscuro);
+    margin-bottom: 6px;
+}
+
+.item-ingrediente p {
+    font-size: 0.92rem;
+    color: var(--texto-suave);
+}
+
+/* PARA QUÉ SIRVIÓ */
+.lista-beneficios {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 18px;
+}
+
+.beneficio {
+    background-color: var(--verde-claro);
+    padding: 18px;
+    border-radius: 8px;
+}
+
+.beneficio h4 {
+    color: var(--verde-oscuro);
+    margin-bottom: 6px;
+    font-size: 1.05rem;
+}
+
+.beneficio p {
+    font-size: 0.93rem;
+}
+
+/* IMPACTO EN LA COMUNIDAD */
+.lista-impacto {
+    margin-top: 12px;
+    padding-left: 20px;
+}
+
+.lista-impacto li {
+    margin-bottom: 10px;
+}
+
+/* CONCLUSIONES */
+.lista-conclusiones {
+    padding-left: 22px;
+}
+
+.lista-conclusiones li {
+    margin-bottom: 12px;
+    padding-left: 5px;
+}
+
+/* PIE DE PÁGINA */
+.pie-pagina {
+    background-color: var(--verde-oscuro);
+    color: var(--blanco);
+    text-align: center;
+    padding: 22px 15px;
+    margin-top: 40px;
+}
+
+.pie-pagina p {
+    font-size: 0.9rem;
+}
+
+.credito-autor {
+    font-size: 0.78rem !important;
+    opacity: 0.75;
+    margin-top: 6px;
+}
+
+/* RESPONSIVE PARA CELULARES */
+@media (max-width: 650px) {
+    .contenedor-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .info-integrantes {
+        width: 100%;
+    }
+
+    .hero h2 {
+        font-size: 1.5rem;
+    }
+}
